@@ -8,6 +8,9 @@ plugin directory would break the manual install path documented in the README.
 
 There is no build step and no dependencies. The skill is four plain files.
 
+Where the project stands and what comes next is in `docs/claude/status.md`. Update it in
+the same pull request as the step it records.
+
 ## Things that are duplicated on purpose, and must be changed together
 
 **The band table** — the five rows explaining what Weak through Excellent mean — appears
